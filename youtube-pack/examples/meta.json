@@ -1,0 +1,126 @@
+{
+  "out": "deliverables",
+  "series_heading": "MORE FROM THIS STREAM",
+  "links": "LINKS\nWatch live on Twitch: https://www.twitch.tv/0xsero\nFull live replay: https://youtube.com/live/r5snzgrEcnE\nDiscord: https://discord.gg/T6dNqyc5J8\nX: https://x.com/0xSero\nGitHub: https://github.com/0xSero\nHugging Face: https://huggingface.co/0xSero\nSybil Solutions: https://sybilsolutions.ai",
+  "foot": "Recorded live on 8 December 2026 and edited from the 1:29:31 stream. Captions are machine transcription; translated caption tracks are machine translations, not human-reviewed.",
+  "videos": {
+    "part1": {
+      "short": "Making money with AI agents",
+      "titles": [
+        "Making Money with AI Agents: Find the Demand First",
+        "How to Make Money with AI Agents: Find Demand, Don't Build an App",
+        "AI Agents Find the Demand: Real Ways to Make Money with Them"
+      ],
+      "intro": "Where is the money with AI agents right now? Not in building another app. In this edited live session I walk through how I actually use agents: as a personal assistant, as a research team that finds unmet demand (Google Trends, a JetKVM price check for Poland), as n8n-style workflows that enterprises already pay for, and as a way to find local businesses that still have no website.\n\nAlso covered: replacing an accountant, a lawyer and an editor with agents, compounding on YouTube, why you shouldn't spend energy predicting five years out, research skills, translated captions, \"company brains\", and why you should lock in demand and an audience before you build software.",
+      "chapters": [
+        "0:00 Where the money is: unmet demand",
+        "0:12 Content creation with an agent",
+        "0:52 AI as a personal assistant",
+        "1:14 Finding demand with Google Trends",
+        "3:20 Replacing the accountant, lawyer and editor",
+        "3:38 n8n workflows: how enterprises use AI",
+        "6:43 Local businesses with no website",
+        "9:09 Compounding on YouTube",
+        "10:40 JetKVM: matching supply and demand",
+        "13:04 Don't worry about five years out",
+        "14:07 Skills, translated captions and company brains",
+        "16:19 Don't build software before demand"
+      ],
+      "resources": "MENTIONED\nGoogle Trends: https://trends.google.com\nn8n: https://n8n.io\nJetKVM: https://jetkvm.com\nT3 Code: https://t3.codes\n\nSearch volumes and prices were pulled live by an agent during the stream; treat them as a starting point and re-check before acting on them.",
+      "tags": [
+        "make money with AI",
+        "AI agents",
+        "AI agents business",
+        "AI side hustle",
+        "AI automation",
+        "n8n",
+        "n8n workflows",
+        "Google Trends",
+        "AI research agent",
+        "AI for small business",
+        "local business websites",
+        "agentic workflows",
+        "AI entrepreneurship",
+        "T3 Code",
+        "content creation with AI"
+      ],
+      "hashtags": "#AIAgents #MakeMoneyWithAI #Automation"
+    },
+    "part2": {
+      "short": "Growing on X",
+      "titles": [
+        "How I Got 150M Impressions on X: Just Post",
+        "Growing on X in 2026: Treat It Like a Journal",
+        "What the Open-Source X Algorithm Actually Rewards"
+      ],
+      "intro": "How do you grow on X (Twitter) when you are starting from zero, or when you can't post about your day job? This edited live Q&A covers what worked for me: 150 million impressions this year from posting 20–30 times a day, treating X like a journal instead of something to min-max, conferences versus online distribution, why I turn down sponsored posts, and how to grow from 50 followers by genuinely interacting with people in your niche.\n\nThen we read the open-source X algorithm with an agent: which actions it rewards (replies, quotes, shares, follows), which it punishes (mutes, blocks, \"not interested\"), and why repeated posts to the same viewer decay.",
+      "chapters": [
+        "0:00 Conferences vs. posting on X",
+        "1:45 Posting with a day job, and 150M impressions",
+        "4:04 Luck, consistency and no sponsored posts",
+        "6:07 Most X users never interact",
+        "7:38 Growing from 50 followers",
+        "9:08 What the open-source X algorithm rewards"
+      ],
+      "resources": "SOURCES\nX recommendation algorithm (open source): https://github.com/xai-org/x-algorithm\n\nThe participation figures on screen (for example, roughly 98.5% of people only viewing) came from an AI research run during the stream. They are estimates that vary by source, platform and definition; treat them as directional, not exact. The algorithm summary is an agent's reading of the repository and may lag behind changes to it.",
+      "tags": [
+        "grow on X",
+        "grow on Twitter",
+        "X algorithm",
+        "Twitter algorithm",
+        "X algorithm open source",
+        "how to grow on X",
+        "Twitter growth",
+        "social media growth",
+        "personal brand",
+        "content creation",
+        "tech Twitter",
+        "X impressions",
+        "building an audience",
+        "creator economy",
+        "posting consistency"
+      ],
+      "hashtags": "#XAlgorithm #TwitterGrowth #ContentCreation"
+    },
+    "part3": {
+      "short": "Why AI compute keeps getting more expensive",
+      "titles": [
+        "Why AI Compute Keeps Getting More Expensive",
+        "15,000 Tokens/s: Why AI Is Moving to Custom Chips",
+        "Five Years of Compute Prices: ASICs, Taalas & the Chip Supply Chain"
+      ],
+      "intro": "Why are GPUs, RAM and every kind of compute getting more expensive, and why won't it be fixed soon? This edited live session starts with a model etched directly into silicon running at roughly 15,000 tokens per second, then works backwards: why AI labs build their own inference chips, the Bitcoin lesson (CPUs → GPUs → FPGAs → ASICs), Taalas' approach of putting model weights in hardware, and the tightly coupled chip supply chain with choke points at high-purity materials, ASML lithography, fabs and power.\n\nWe also look at how a mixture-of-experts model is structured, what an agent found about compute prices since 2021, and the uncomfortable safety trade-off of very capable models running on cheap local hardware.",
+      "chapters": [
+        "0:00 A model etched into silicon",
+        "0:17 Why AI labs build their own chips",
+        "1:25 From GPUs to ASICs: the Bitcoin lesson",
+        "2:50 Taalas: model weights in hardware",
+        "4:10 The chip supply chain's choke points",
+        "7:15 Why the shortage is getting worse",
+        "8:24 Could weights be etched universally?",
+        "9:07 Inside a mixture-of-experts model",
+        "11:27 Compute prices since 2021",
+        "12:14 The safety trade-off of capable local AI"
+      ],
+      "resources": "CORRECTIONS (also shown on screen)\n- High-purity quartz for chipmaking comes from Spruce Pine, North Carolina (not \"South California\"). Hurricane Helene flooded the area in September 2024.\n- ASML EUV lithography machines cost roughly $200M each; the newest High-NA EUV machines are about $380M.\n\nMENTIONED\nTaalas: https://taalas.com\nASML: https://www.asml.com\n\nThroughput figures were read from vendor demo pages on stream. Price changes were gathered live by an agent; check current prices before buying.",
+      "tags": [
+        "AI chips",
+        "ASIC",
+        "Taalas",
+        "AI inference chips",
+        "compute prices",
+        "GPU prices",
+        "DRAM prices",
+        "chip supply chain",
+        "ASML",
+        "TSMC",
+        "semiconductors",
+        "mixture of experts",
+        "local AI",
+        "AI hardware",
+        "tokens per second"
+      ],
+      "hashtags": "#AIChips #Semiconductors #LocalAI"
+    }
+  }
+}

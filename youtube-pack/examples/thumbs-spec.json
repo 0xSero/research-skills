@@ -1,0 +1,23 @@
+{
+  "out": "thumbnails",
+  "videos": {
+    "part1": {
+      "kick": "Making money with AI agents", "foot": "0xSero · live research",
+      "A": {"lines": [[["Find the", false]], [["demand", true], [" first.", false]]]},
+      "B": {"struck": "Build an app.", "lines": [[["Find ", false], ["demand.", true]]]},
+      "C": {"lines": [[["Agents find", false]], [["the ", false], ["demand.", true]]], "crop": "src/c1.png", "kick": "Real research · Poland"}
+    },
+    "part2": {
+      "kick": "Growing on X", "foot": "0xSero · live Q&A",
+      "A": {"stack": [{"lines": [[["150M", false]]], "size": 330}, {"lines": [[["impressions. ", false], ["Just post.", true]]], "size": 104}]},
+      "B": {"struck": "Min-max it.", "lines": [[["Treat X like", false]], [["a ", false], ["journal.", true]]]},
+      "C": {"lines": [[["What X", false]], [["rewards.", true]]], "crop": "src/c2.png", "kick": "The open-source X algorithm"}
+    },
+    "part3": {
+      "kick": "Why AI compute costs more", "foot": "0xSero · local AI research",
+      "A": {"lines": [[["Compute keeps", false]], [["getting ", false], ["pricier.", true]]]},
+      "B": {"struck": "230 tok/s", "lines": [[["15,000 ", false], ["tok/s.", true]]], "kick": "A model etched into silicon"},
+      "C": {"lines": [[["Five years", false]], [["of ", false], ["compute.", true]]], "crop": "src/c3.png", "kick": "ASICs · Taalas · supply chain"}
+    }
+  }
+}
